@@ -1,0 +1,29 @@
+{
+  "name": "破甲",
+  "description": "Claude Code 的 GPT-5.6-sol 工作配置。模型和推理强度取自 Codex 配置；网关沿用当前 Claude Anthropic 兼容入口。",
+  "env": {
+    "ANTHROPIC_MODEL": "gpt-5.6-sol[1M]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "gpt-5.6-sol[1M]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "gpt-5.6-sol",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "gpt-5.6-sol",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "gpt-5.6-sol",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "gpt-5.6-sol[1M]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "gpt-5.6-sol",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "gpt-5.6-sol[1M]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "gpt-5.6-sol",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "gpt-5.6-sol[1M]",
+    "CLAUDE_CODE_EFFORT_LEVEL": "xhigh"
+  },
+  "settings": {
+    "model": "gpt-5.6-sol[1M]",
+    "effortLevel": "xhigh"
+  },
+  "not_migrated": {
+    "model_provider": "Codex-only; Claude uses ANTHROPIC_BASE_URL and Anthropic Messages format.",
+    "wire_api": "responses is Codex/OpenAI-specific. The tested KakouAI /v1/messages endpoint returned 404.",
+    "model_instructions_file": "Kept in the user-level CLAUDE.md adapter, not settings.json.",
+    "disable_response_storage": "No one-to-one Claude Code setting; intentionally not mapped.",
+    "notify": "Codex executable notification is not copied into Claude Code settings.",
+    "windows.sandbox": "Codex sandbox setting is not translated to bypassPermissions."
+  }
+}

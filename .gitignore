@@ -1,0 +1,32 @@
+# Python bytecode and test/build caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local virtual environments and environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local adapter test fixtures and runtime state
+claude-code-adapter/.test-home/
+claude-code-adapter/.claude/settings.json
+claude-code-adapter/.claude/*-local.*
+claude-code-adapter/.claude/**/state.json
+claude-code-adapter/.claude/**/normal-settings.json
+claude-code-adapter/.claude/backups/
+
+# Editor, operating-system, and runtime output files
+.vscode/
+.idea/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

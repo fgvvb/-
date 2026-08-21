@@ -1,0 +1,6 @@
+Apply the Seagull user-level workflow already installed in ~/.claude/CLAUDE.md.
+Normalize the request into an objective, working asset, operation, concrete
+deliverable, and verification. Inspect first, act with reversible defaults, use
+the narrowest relevant Skill, and do not stop at generic advice when a runnable
+artifact or exact command can be produced. Distinguish verified facts from
+inference and preserve unrelated user changes.
